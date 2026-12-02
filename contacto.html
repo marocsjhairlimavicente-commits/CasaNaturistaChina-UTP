@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <!-- 1. Datos básicos: codificación (tildes y ñ) y vista adaptable en celular -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Casa Naturista China</title>
+
+  <!-- 2. Para buscadores (SEO): descripción, palabras clave, autor e indexación -->
+  <meta name="description" content="Contacta a Casa Naturista China: asesoría gratuita, WhatsApp, correo, direcciones y horarios de nuestros locales en Tacna.">
+  <meta name="keywords" content="contacto tienda naturista, asesoría gratuita, WhatsApp, horarios, dirección, Tacna">
+  <meta name="author" content="Grupo 2 - Taller de Programación Web (UTP)">
+  <meta name="robots" content="index, follow">
+
+  <!-- 3. Color de la barra del navegador en el celular (claro y oscuro) -->
+  <meta name="theme-color" content="#1E5A2C" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+
+  <!-- 4. Vista previa al compartir el enlace (WhatsApp, Facebook, X).
+       Cuando el sitio esté publicado, og:image debe llevar la dirección completa (https://...). -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Casa Naturista China">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Contacto | Casa Naturista China">
+  <meta property="og:description" content="Contacta a Casa Naturista China: asesoría gratuita, WhatsApp, correo, direcciones y horarios de nuestros locales en Tacna.">
+  <meta property="og:image" content="img/local-1.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- 5. Iconos: pestaña del navegador y acceso directo en iPhone -->
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/logo.png">
+
+  <!-- 6. Fuente Poppins (preconnect adelanta la conexión con Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- 7. Estilos (Impresion.css solo se usa al imprimir) y modo oscuro -->
+  <link rel="stylesheet" href="css/estilos.css">
+  <!-- Iconos Font Awesome: los cargo sin bloquear la página (media="print" y al terminar
+       paso a "all"), así el texto aparece antes. Si no hay JavaScript, entra por <noscript>. -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+  <link rel="stylesheet" href="css/Impresion.css" media="print">
+
+  <script src="js/tema.js"></script>
+
+  <!-- 8. Datos estructurados (JSON-LD): le digo a Google que somos una tienda
+       física en Tacna, con nuestros dos locales, teléfono y horarios.
+       No se ve en la página; lo leen los buscadores (y Google Maps). -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "#organizacion",
+        "name": "Casa Naturista China",
+        "description": "Productos naturales originales y asesoría personalizada en Tacna.",
+        "email": "farmaciachinatacna@gmail.com",
+        "telephone": "+51 919 589 549",
+        "areaServed": "PE"
+      },
+      {
+        "@type": "Store",
+        "name": "Casa Naturista China — Local 1 (Cercado)",
+        "parentOrganization": { "@id": "#organizacion" },
+        "telephone": "+51 919 589 549",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Av. Patricio Melendez 1290",
+          "addressLocality": "Tacna",
+          "addressRegion": "Tacna",
+          "addressCountry": "PE"
+        },
+        "hasMap": "https://maps.app.goo.gl/2axtPpLy4h4LhoJGA",
+        "openingHoursSpecification": [
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "09:00", "closes": "20:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "09:00", "closes": "14:00" }
+        ]
+      },
+      {
+        "@type": "Store",
+        "name": "Casa Naturista China — Local 2 (Gregorio Albarracín)",
+        "parentOrganization": { "@id": "#organizacion" },
+        "telephone": "+51 919 589 549",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Asoc. San Francisco Mz 19 Lote 1",
+          "addressLocality": "Coronel Gregorio Albarracín Lanchipa",
+          "addressRegion": "Tacna",
+          "addressCountry": "PE"
+        },
+        "openingHoursSpecification": [
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "09:00", "closes": "19:00" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+  <header>
+    <div class="barra-superior">
+      Envíos a todo el Perú &nbsp;|&nbsp; Productos 100 % originales &nbsp;|&nbsp; 2 locales en Tacna
+    </div>
+    <div class="encabezado">
+      <div class="contenedor">
+        <a href="index.html" class="logo">
+          <img src="img/logo.webp" width="250" height="254" alt="Logo de Casa Naturista China">
+          <span>Casa Naturista<br>China</span>
+        </a>
+
+        <button type="button" class="boton-hamburguesa" id="boton-menu" aria-label="Abrir o cerrar el menú" aria-expanded="false" aria-controls="menu-principal">&#9776;</button>
+        <nav id="menu-principal">
+          <ul class="menu">
+            <li><a href="index.html"><i class="fa-solid fa-house"></i> Inicio</a></li>
+            <li><a href="productos.html"><i class="fa-solid fa-cart-shopping"></i> Productos</a></li>
+            <li><a href="nosotros.html"><i class="fa-solid fa-user-group"></i> Nosotros</a></li>
+            <li><a href="blog.html"><i class="fa-solid fa-book-open"></i> Blog</a></li>
+            <li><a href="contacto.html" class="activo"><i class="fa-solid fa-phone"></i> Contacto</a></li>
+          </ul>
+        </nav>
+        
+        <input type="checkbox" id="theme-toggle" class="theme-toggle" aria-label="Activar modo oscuro">
+        <label for="theme-toggle" class="boton-theme" title="Cambiar modo claro/oscuro">
+          <i class="fa-solid fa-moon icono-luna" aria-hidden="true"></i>
+          <i class="fa-solid fa-sun icono-sol" aria-hidden="true"></i>
+          <span class="sr-only">Cambiar modo claro/oscuro</span>
+        </label>
+        <a href="https://wa.me/51919589549" class="boton-whatsapp" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp 919 589 549
+        </a>
+
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="seccion contacto">
+      <div class="contenedor">
+
+        <form id="form-contacto" class="formulario" action="mailto:farmaciachinatacna@gmail.com" method="post" enctype="text/plain">
+
+          <span class="etiqueta-seccion">Asesoría gratuita</span>
+          <h1 class="titulo-pagina">Cuéntanos tu caso</h1>
+          <p>Nos comunicaremos contigo por el medio que elijas para atender tu consulta.</p>
+
+          <div class="fila-campos">
+            <div class="campo">
+              <label for="nombre">Nombre y apellido</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana Quispe" minlength="3" pattern="(?=.*[A-Za-zÁÉÍÓÚáéíóúÑñÜü])[A-Za-zÁÉÍÓÚáéíóúÑñÜü .'\-]{3,}" title="Escribe al menos 3 letras; puedes incluir espacios y guiones." autocomplete="name" required>
+               <p class="mensaje-campo" id="msg-nombre" role="alert"></p>
+                   <p id="saludo-personalizado" aria-live="polite"></p>
+            </div>
+            <div class="campo">
+              <label for="telefono">Número de celular</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="9XXXXXXXX" inputmode="numeric" pattern="9[0-9]{8}" minlength="9" maxlength="9" title="Ingresa exactamente 9 dígitos y empieza con 9." autocomplete="tel" required>
+              <p class="mensaje-campo" id="msg-telefono"></p>
+            </div>
+          </div>
+
+          <div class="campo">
+            <label for="correo">Correo electrónico <span class="opcional">(opcional)</span> </label>
+            <input type="email" id="correo" name="correo" placeholder="tu@correo.com" autocomplete="email">
+            <p class="mensaje-campo" id="msg-correo"></p>
+          </div>
+
+          <div class="fila-campos">
+            <div class="campo">
+              <label for="local">Local más cercano</label>
+              <select id="local" name="local">
+                <option value="">Elige un local</option>
+                <option value="local-1">Local 1 — Cercado de Tacna</option>
+                <option value="local-2">Local 2 — Gregorio Albarracín</option>
+                <option value="envio">Prefiero envío a domicilio</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="necesidad">¿Qué quieres mejorar?</label>
+             <select id="necesidad" name="necesidad" required>
+
+                <option value="">Elige una opción</option>
+                <option value="digestion">Digestión y desintoxicación</option>
+                <option value="energia">Energía y vitalidad</option>
+                <option value="huesos">Huesos y articulaciones</option>
+                <option value="defensas">Defensas</option>
+                <option value="corazon">Corazón y presión</option>
+                <option value="piel">Belleza y piel</option>
+                <option value="descanso">Descanso y estrés</option>
+              </select>
+            </div>
+          </div>
+
+<div class="campo">
+  <label for="motivo">Motivo de la consulta</label>
+  <div class="entrada entrada-select">
+    <select id="motivo" name="motivo" required>
+      <option value="">Elige un motivo</option>
+      <option value="Asesoría sobre un producto">Asesoría sobre un producto</option>
+      <option value="Precios y disponibilidad">Precios y disponibilidad</option>
+      <option value="Hacer un pedido">Hacer un pedido</option>
+      <option value="Envío a domicilio">Envío a domicilio</option>
+      <option value="Compra mayorista">Compra mayorista</option>
+      <option value="Sugerencia o reclamo">Sugerencia o reclamo</option>
+      <option value="Otro">Otro</option>
+    </select>
+  </div>
+  <p class="mensaje-campo" id="msg-motivo" role="alert"></p>
+</div>
+
+<div class="campo" id="campo-preferencia">
+  <span class="etiqueta-grupo" id="etq-preferencia">Preferencia de contacto</span>
+  <div class="opciones" role="radiogroup" aria-labelledby="etq-preferencia">
+    <label class="opcion">
+      <input type="radio" name="preferencia" value="WhatsApp" checked>
+      <span class="opcion-tarjeta"><i class="fa-brands fa-whatsapp"></i> WhatsApp</span>
+    </label>
+    <label class="opcion">
+      <input type="radio" name="preferencia" value="Llamada telefónica">
+      <span class="opcion-tarjeta"><i class="fa-solid fa-phone"></i> Llamada</span>
+    </label>
+    <label class="opcion">
+      <input type="radio" name="preferencia" value="Correo electrónico">
+      <span class="opcion-tarjeta"><i class="fa-solid fa-envelope"></i> Correo</span>
+    </label>
+  </div>
+  <p class="mensaje-campo" id="msg-preferencia" role="alert"></p>
+  <p class="ayuda-preferencia" id="ayuda-preferencia">Te enviaremos la consulta por WhatsApp.</p>
+</div>
+
+<div class="campo">
+  <label for="horario">Horario preferido</label>
+  <div class="entrada entrada-select">
+    <select id="horario" name="horario" required>
+      <option value="">Elige un horario</option>
+      <option value="Mañana (9:00 – 12:00)">Mañana (9:00 – 12:00)</option>
+      <option value="Tarde (12:00 – 17:00)">Tarde (12:00 – 17:00)</option>
+      <option value="Noche (17:00 – 19:00)">Noche (17:00 – 20:00)</option>
+    </select>
+  </div>
+  <p class="mensaje-campo" id="msg-horario" role="alert"></p>
+</div>
+
+          <div class="campo">
+            <label for="mensaje">Cuéntanos tu caso</label>
+            <textarea id="mensaje" name="mensaje" minlength="10" maxlength="500" placeholder="Desde cuándo lo sientes, qué tomas hoy, si tienes algún tratamiento médico..." required></textarea>
+         
+         <p class="contador" id="contador-mensaje">0 / 500 caracteres</p>
+         <p class="mensaje-campo" id="msg-mensaje"  role="alert"></p>
+
+          </div>
+
+          <div class="campo campo-casilla">
+            <input type="checkbox" id="autorizo" name="autorizo" required>
+            <label for="autorizo">Acepto que Casa Naturista China utilice mis datos únicamente para atender esta consulta y contactarme por el medio que he elegido.</label>
+
+          </div>
+      <button type="submit" id="boton-enviar" class="boton-enviar">
+        <span class="boton-contenido boton-normal"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Enviar consulta</span>
+      </button>
+      <p id="estado-envio-contacto" class="mensaje-campo" role="status" aria-live="polite"></p>
+        </form>
+
+        <aside class="datos-contacto">
+          <h2>O contáctanos directo</h2>
+          <ul class="lista-contacto">
+            <li>
+              <strong><i class="fa-brands fa-whatsapp"></i> WhatsApp</strong>
+              <a href="https://wa.me/51919589549" target="_blank" rel="noopener">919 589 549</a><br>
+              Lunes a sábado 9:00 – 20:00
+            </li>
+            <li>
+              <strong><i class="fa-solid fa-envelope"></i> Correo</strong>
+              
+              <a href="mailto:farmaciachinatacna@gmail.com">farmaciachinatacna@gmail.com</a><br>
+              Pedidos mayoristas y facturación
+            </li>
+            <li>
+              <strong><i class="fa-solid fa-location-dot"></i> Local 1 — Cercado</strong>
+             Av. Patricio Melendez 1290, Cercado de Tacna
+            </li>
+            <li>
+              <strong><i class="fa-solid fa-location-dot"></i> Local 2 — Gregorio Albarracín</strong>
+              Asoc. San Francisco Mz 19 Lote 1- Distrito CGAL, Tacna
+            </li>
+          </ul>
+
+          <p>
+            <strong><i class="fa-solid fa-store"></i> ¿Tienes una botica o tienda?</strong><br>
+            Pide nuestra lista de precios mayorista con factura y despacho a todo el Perú.
+            <a href="https://wa.me/51919589549?text=Hola,%20quiero%20la%20lista%20mayorista" target="_blank" rel="noopener">Solicitar lista mayorista</a>
+          </p>
+        </aside>
+
+      </div>
+    </section>
+
+    <section class="seccion fondo-blanco" id="horarios">
+      <div class="contenedor">
+        <h2>Horarios de atención</h2>
+        <p class="intro-seccion">Los horarios pueden variar en feriados; confirma por WhatsApp antes de venir.</p>
+
+        <div class="tabla-contenedor">
+          
+          <table class="tabla">
+            <caption>Horario de los locales — Casa Naturista China</caption>
+
+            <thead>
+              <tr>
+                <th>Local</th>
+                <th>Dirección</th>
+                <th>Lunes a viernes</th>
+                <th>Sábado</th>
+                <th>Domingo</th>
+                <th>Teléfono</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <th>Local 1 — Cercado</th>
+                <td>Av. Patricio Melendez 1290, Cercado de Tacna</td>
+                <td>9:00 – 20:00</td>
+                <td>9:00 – 20:00</td>
+                <td>9:00 – 14:00</td>
+                <td>919 589 549</td>
+              </tr>
+              <tr>
+                <th>Local 2 — Gregorio Albarracín</th>
+                <td>Asoc. San Francisco Mz 19 Lote 1- Distrito CGAL, Tacna</td>
+                <td>9:00 – 19:00</td>
+                <td>9:00 – 19:00</td>
+                <td>9:00 – 14:00</td>
+                <td>919 589 549</td>
+              </tr>
+              <tr>
+                <th>Envíos a domicilio</th>
+                <td>Tacna y todo el Perú</td>
+                <td>Pedidos hasta las 17:00</td>
+                <td>Pedidos hasta las 13:00</td>
+                <td class="no-disponible">Sin despacho</td>
+                <td>919 589 549</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+<section class="seccion" id="mapa">
+  <div class="contenedor">
+    <h2>Cómo llegar a Farmacia China</h2>
+
+    <iframe class="mapa"
+      src="https://www.google.com/maps?q=-18.0012292,-70.255739&output=embed"height="380"
+      title="Mapa de ubicación de Farmacia China en Tacna"
+      loading="lazy"
+      allowfullscreen>
+    </iframe>
+       <a class="boton boton-verde boton-mapa"
+       href="https://www.google.com/maps/place/Farmacia+China/@-18.0012085,-70.2660173,15z/data=!3m1!4b1!4m6!3m5!1s0x915acf601aa0c3b3:0xc2d03d82bc2cabeb!8m2!3d-18.0012292!4d-70.255739!16s%2Fg%2F11x0gd92vx"
+       target="_blank"
+       rel="noopener">
+       Abrir ubicación en Google Maps
+    </a>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie-columnas">
+        <div class="pie-columna">
+          <a href="index.html" class="logo">
+            <img src="img/logo.webp" width="250" height="254" alt="Logo de Casa Naturista China">
+            <span>Casa Naturista<br>China</span>
+          </a>
+          <p>Productos naturales originales y asesoría real para toda la familia, desde 2024 en Tacna.</p>
+        </div>
+        <div class="pie-columna pie-contacto">
+          <h3>Contacto</h3>
+          <ul>
+            
+            <li class="dato"><span class="dato-icono" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span><span>Local 1: Av. Patricio Melendez 1290, Cercado de Tacna</span></li>
+            <li class="dato"><span class="dato-icono" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span><span>Local 2: Asoc. San Francisco Mz 19 Lote 1- Distrito CGAL, Tacna</span></li>
+            <li class="dato"><span class="dato-icono" aria-hidden="true"><i class="fa-brands fa-whatsapp"></i></span><span>WhatsApp: <a href="https://wa.me/51919589549">919 589 549</a></span></li>
+            <li class="dato"><span class="dato-icono" aria-hidden="true"><i class="fa-solid fa-envelope"></i></span><span>Correo: <a href="mailto:farmaciachinatacna@gmail.com">farmaciachinatacna@gmail.com</a></span></li>
+          </ul>
+        </div>
+        <div class="pie-columna">
+          <h3>Enlaces rápidos</h3>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="index.html#destacados">Productos destacados</a></li>
+            <li><a href="index.html#como-funciona">Cómo funciona</a></li>
+            <li><a href="index.html#necesidades">¿Qué quieres mejorar?</a></li>
+          </ul>
+        </div>
+        <div class="pie-columna">
+          <h3>Síguenos</h3>
+          <div class="redes">
+            
+            <a href="https://www.facebook.com/casanaturistachina/" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i> Facebook</a>
+            <a href="https://www.instagram.com/casanaturistachina/?hl=es-la/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Instagram</a>
+            <a href="https://www.tiktok.com/@casanaturistachina?lang=es/" target="_blank" rel="noopener"><i class="fa-brands fa-tiktok"></i> TikTok</a>
+          </div>
+        </div>
+      </div>
+      <div class="pie-final">
+        <p>&copy; 2026 Casa Naturista China. Todos los derechos reservados.</p>
+        <ul>
+          <li><a href="#">Términos</a></li>
+          <li><a href="#">Privacidad</a></li>
+          <li><a href="#">Libro de reclamaciones</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/datos.js" defer></script>
+  <script src="js/funciones.js" defer></script>
+</body>
+
+</html>

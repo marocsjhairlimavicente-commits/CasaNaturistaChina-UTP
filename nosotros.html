@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <!-- 1. Datos básicos: codificación (tildes y ñ) y vista adaptable en celular -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosotros | Casa Naturista China</title>
+
+  <!-- 2. Para buscadores (SEO): descripción, palabras clave, autor e indexación -->
+  <meta name="description" content="Conoce Casa Naturista China: quiénes somos, nuestros dos locales en Tacna y cómo trabajamos.">
+  <meta name="keywords" content="Casa Naturista China, quiénes somos, locales en Tacna, tienda naturista, misión y visión">
+  <meta name="author" content="Grupo 2 - Taller de Programación Web (UTP)">
+  <meta name="robots" content="index, follow">
+
+  <!-- 3. Color de la barra del navegador en el celular (claro y oscuro) -->
+  <meta name="theme-color" content="#1E5A2C" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+
+  <!-- 4. Vista previa al compartir el enlace (WhatsApp, Facebook, X).
+       Cuando el sitio esté publicado, og:image debe llevar la dirección completa (https://...). -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Casa Naturista China">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Nosotros | Casa Naturista China">
+  <meta property="og:description" content="Conoce Casa Naturista China: quiénes somos, nuestros dos locales en Tacna y cómo trabajamos.">
+  <meta property="og:image" content="img/local-1.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- 5. Iconos: pestaña del navegador y acceso directo en iPhone -->
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/logo.png">
+
+  <!-- 6. Fuente Poppins (preconnect adelanta la conexión con Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- 7. Estilos (Impresion.css solo se usa al imprimir) y modo oscuro -->
+  <link rel="stylesheet" href="css/estilos.css">
+  <!-- Iconos Font Awesome: los cargo sin bloquear la página (media="print" y al terminar
+       paso a "all"), así el texto aparece antes. Si no hay JavaScript, entra por <noscript>. -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+  <link rel="stylesheet" href="css/Impresion.css" media="print">
+
+  <script src="js/tema.js"></script>
+</head>
+
+<body>
+
+  <header>
+    <div class="barra-superior">
+      Envíos a todo el Perú &nbsp;|&nbsp; Productos 100 % originales &nbsp;|&nbsp; 2 locales en Tacna
+    </div>
+    <div class="encabezado">
+      <div class="contenedor">
+        <a href="index.html" class="logo">
+          <img src="img/logo.webp" width="250" height="254" alt="Logo de Casa Naturista China">
+          <span>Casa Naturista<br>China</span>
+        </a>
+
+        <button type="button" class="boton-hamburguesa" id="boton-menu" aria-label="Abrir o cerrar el menú" aria-expanded="false" aria-controls="menu-principal">&#9776;</button>
+        <nav id="menu-principal">
+          <ul class="menu">
+            <li><a href="index.html"><i class="fa-solid fa-house"></i> Inicio</a></li>
+            <li><a href="productos.html"><i class="fa-solid fa-cart-shopping"></i> Productos</a></li>
+            <li><a href="nosotros.html" class="activo"><i class="fa-solid fa-user-group"></i> Nosotros</a></li>
+            <li><a href="blog.html"><i class="fa-solid fa-book-open"></i> Blog</a></li>
+            <li><a href="contacto.html"><i class="fa-solid fa-phone"></i> Contacto</a></li>
+          </ul>
+        </nav>
+        
+        <input type="checkbox" id="theme-toggle" class="theme-toggle" aria-label="Activar modo oscuro">
+        <label for="theme-toggle" class="boton-theme" title="Cambiar modo claro/oscuro">
+          <i class="fa-solid fa-moon icono-luna" aria-hidden="true"></i>
+          <i class="fa-solid fa-sun icono-sol" aria-hidden="true"></i>
+          <span class="sr-only">Cambiar modo claro/oscuro</span>
+        </label>
+        <a href="https://wa.me/51919589549" class="boton-whatsapp" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp 919 589 549
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="seccion">
+      <div class="contenedor dos-columnas">
+
+        <div>
+          <span class="etiqueta-seccion">Quiénes somos</span>
+          <h1 class="titulo-pagina">Una casa naturista con asesoría de verdad</h1>
+          <p>
+            Casa Naturista China nació en 2024 en Tacna con una idea sencilla:
+            vender productos naturales originales y explicar bien cómo usarlos.
+            Hoy atendemos en dos locales y enviamos a todo el Perú.
+          </p>
+          <p>
+            Sabemos que algunos clientes ya conocen lo que buscan y otros necesitan
+            orientación. Por eso esta web reúne en un solo lugar precio, forma de uso,
+            presentación y disponibilidad de cada producto, para que compares y decidas
+            con tranquilidad.
+          </p>
+
+        </div>
+ 
+
+
+ <img src="img/soloho.svg" width="140" height="110" alt="solo hojas " class="hoja">
+
+        <div>
+
+          <figure class="video-contenedor">
+            <video class="video" controls playsinline preload="metadata"
+                   poster="img/poster-presentacion.webp">
+              <source src="media/presentacion.mp4" type="video/mp4">
+              Tu navegador no puede reproducir este video.
+            </video>
+            <figcaption><i class="fa-solid fa-circle-play"></i> Conoce Casa Naturista China en 15 segundos</figcaption>
+          </figure>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="seccion fondo-blanco">
+      <div class="contenedor">
+        <div class="cuadricula">
+          <article class="paso">
+            <h3>Misión</h3>
+            <p>Acercar a las familias de Tacna productos naturales originales, con información clara y acompañamiento durante todo el tratamiento.</p>
+          </article>
+          <article class="paso">
+            <h3>Visión</h3>
+            <p>Ser la casa naturista de referencia en el sur del Perú por la confianza de sus clientes y la calidad de su asesoría.</p>
+          </article>
+          <article class="paso">
+            <h3>Valores</h3>
+            <p>Honestidad en lo que recomendamos, productos 100 % originales y respeto por el tiempo y la salud de cada cliente.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="locales">
+      <div class="contenedor">
+        <span class="etiqueta-seccion">Dónde estamos</span>
+        <h2>Nuestros dos locales en Tacna</h2>
+
+        <div class="cuadricula">
+
+          <article class="local">
+            
+            <img loading="lazy" decoding="async" width="800" height="827" src="img/local-1.webp" alt="Fachada del Local 1 de Casa Naturista China en el Cercado de Tacna">
+            <div class="local-cuerpo">
+
+              <h3>Local 1 — Cercado</h3>
+              <p>Local 1: Av. Patricio Melendez 1290, Cercado de Tacna<br>Lunes a sábado 9:00 – 20:00 · Domingo 9:00 – 14:00</p>
+              <a href="https://maps.app.goo.gl/2axtPpLy4h4LhoJGA" target="_blank" rel="noopener">Ver en Google Maps</a>
+            </div>
+          </article>
+
+          <article class="local">
+            <img loading="lazy" decoding="async" width="800" height="822" src="img/local-2.webp" alt="Fachada del Local 2 de Casa Naturista China en Gregorio Albarracín, Tacna">
+            <div class="local-cuerpo">
+              <h3>Local 2 — Gregorio Albarracín</h3>
+              <p>Local 2: Asoc. San Francisco Mz 19 Lote 1- Distrito CGAL, Tacna<br>Lunes a sábado 9:00 – 19:00 · Domingo cerrado</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Asoc.%20San%20Francisco%20Mz%2019%20Lote%201%2C%20Gregorio%20Albarracin%2C%20Tacna%2C%20Peru" target="_blank" rel="noopener">Ver en Google Maps</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion fondo-blanco" id="preguntas">
+      <div class="contenedor">
+        <h2>Preguntas frecuentes</h2>
+        <div class="cuadricula">
+          <article class="pregunta">
+            <h3>¿Cuánto tarda en notarse?</h3>
+            <p>Entre 2 y 4 semanas de uso continuo para la mayoría de tratamientos. Los cambios son graduales y sostenidos.</p>
+          </article>
+          <article class="pregunta">
+            <h3>¿Se puede combinar?</h3>
+            <p>Sí, pero con criterio. Te indicamos qué combinar, qué separar de tus medicamentos y a qué hora tomarlo.</p>
+          </article>
+          <article class="pregunta">
+            <h3>¿Es para toda la familia?</h3>
+            <p>Casi todo sí, ajustando la dosis. En embarazo, lactancia o tratamiento médico, consúltanos antes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie-columnas">
+        <div class="pie-columna">
+          <a href="index.html" class="logo">
+            <img src="img/logo.webp" width="250" height="254" alt="Logo de Casa Naturista China">
+            <span>Casa Naturista<br>China</span>
+          </a>
+          <p>Productos naturales originales y asesoría real para toda la familia, desde 2024 en Tacna.</p>
+        </div>
+        <div class="pie-columna pie-contacto">
+          <h3>Contacto</h3>
+          <ul>
+            
+            <li class="dato"><span class="dato-icono" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span><span>Local 1: Av. Patricio Melendez 1290, Cercado de Tacna</span></li>
+            <li class="dato"><span class="dato-icono" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span><span>Local 2: Asoc. San Francisco Mz 19 Lote 1- Distrito CGAL, Tacna</span></li>
+            <li class="dato"><span class="dato-icono" aria-hidden="true"><i class="fa-brands fa-whatsapp"></i></span><span>WhatsApp: <a href="https://wa.me/51919589549">919 589 549</a></span></li>
+            <li class="dato"><span class="dato-icono" aria-hidden="true"><i class="fa-solid fa-envelope"></i></span><span>Correo: <a href="mailto:farmaciachinatacna@gmail.com">farmaciachinatacna@gmail.com</a></span></li>
+          </ul>
+        </div>
+        <div class="pie-columna">
+          <h3>Enlaces rápidos</h3>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="index.html#destacados">Productos destacados</a></li>
+            <li><a href="index.html#como-funciona">Cómo funciona</a></li>
+            <li><a href="index.html#necesidades">¿Qué quieres mejorar?</a></li>
+          </ul>
+        </div>
+        <div class="pie-columna">
+          <h3>Síguenos</h3>
+          <div class="redes">
+            
+            <a href="https://www.facebook.com/casanaturistachina/" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i> Facebook</a>
+            <a href="https://www.instagram.com/casanaturistachina/?hl=es-la/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Instagram</a>
+            <a href="https://www.tiktok.com/@casanaturistachina?lang=es/" target="_blank" rel="noopener"><i class="fa-brands fa-tiktok"></i> TikTok</a>
+          </div>
+        </div>
+      </div>
+      <div class="pie-final">
+        <p>&copy; 2026 Casa Naturista China. Todos los derechos reservados.</p>
+        <ul>
+          <li><a href="#">Términos</a></li>
+          <li><a href="#">Privacidad</a></li>
+          <li><a href="#">Libro de reclamaciones</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/datos.js" defer></script>
+  <script src="js/funciones.js" defer></script>
+</body>
+
+</html>

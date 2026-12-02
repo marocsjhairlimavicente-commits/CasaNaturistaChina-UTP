@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <!-- 1. Datos básicos: codificación (tildes y ñ) y vista adaptable en celular -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casa Naturista China | Productos naturales en Tacna</title>
+
+  <!-- 2. Para buscadores (SEO): descripción, palabras clave, autor e indexación -->
+  <meta name="description" content="Casa Naturista China: productos naturales originales y asesoría personalizada en Tacna.">
+  <meta name="keywords" content="casa naturista, productos naturales, tienda naturista, Tacna, cúrcuma, maca, moringa, suplementos naturales">
+  <meta name="author" content="Grupo 2 - Taller de Programación Web (UTP)">
+  <meta name="robots" content="index, follow">
+
+  <!-- 3. Color de la barra del navegador en el celular (claro y oscuro) -->
+  <meta name="theme-color" content="#1E5A2C" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+
+  <!-- 4. Vista previa al compartir el enlace (WhatsApp, Facebook, X).
+       Cuando el sitio esté publicado, og:image debe llevar la dirección completa (https://...). -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Casa Naturista China">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Casa Naturista China | Productos naturales en Tacna">
+  <meta property="og:description" content="Casa Naturista China: productos naturales originales y asesoría personalizada en Tacna.">
+  <meta property="og:image" content="img/hero-productos.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- 5. Iconos: pestaña del navegador y acceso directo en iPhone -->
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/logo.png">
+
+  <!-- 6. Fuente Poppins (preconnect adelanta la conexión con Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- 7. Estilos (Impresion.css solo se usa al imprimir) y modo oscuro -->
+  <link rel="stylesheet" href="css/estilos.css">
+  <!-- Iconos Font Awesome: los cargo sin bloquear la página (media="print" y al terminar
+       paso a "all"), así el texto aparece antes. Si no hay JavaScript, entra por <noscript>. -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+  <link rel="stylesheet" href="css/Impresion.css" media="print">
+
+  <script src="js/tema.js"></script>
+
+  <!-- 8. Datos estructurados (JSON-LD): le digo a Google que somos una tienda
+       física en Tacna, con nuestros dos locales, teléfono y horarios.
+       No se ve en la página; lo leen los buscadores (y Google Maps). -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "#organizacion",
+        "name": "Casa Naturista China",
+        "description": "Productos naturales originales y asesoría personalizada en Tacna.",
+        "email": "farmaciachinatacna@gmail.com",
+        "telephone": "+51 919 589 549",
+        "areaServed": "PE"
+      },
+      {
+        "@type": "Store",
+        "name": "Casa Naturista China — Local 1 (Cercado)",
+        "parentOrganization": { "@id": "#organizacion" },
+        "telephone": "+51 919 589 549",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Av. Patricio Melendez 1290",
+          "addressLocality": "Tacna",
+          "addressRegion": "Tacna",
+          "addressCountry": "PE"
+        },
+        "hasMap": "https://maps.app.goo.gl/2axtPpLy4h4LhoJGA",
+        "openingHoursSpecification": [
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "09:00", "closes": "20:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "09:00", "closes": "14:00" }
+        ]
+      },
+      {
+        "@type": "Store",
+        "name": "Casa Naturista China — Local 2 (Gregorio Albarracín)",
+        "parentOrganization": { "@id": "#organizacion" },
+        "telephone": "+51 919 589 549",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Asoc. San Francisco Mz 19 Lote 1",
+          "addressLocality": "Coronel Gregorio Albarracín Lanchipa",
+          "addressRegion": "Tacna",
+          "addressCountry": "PE"
+        },
+        "openingHoursSpecification": [
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "09:00", "closes": "19:00" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body class="pagina-inicio">
+
+  <div class="bienvenida-turno4" aria-label="Bienvenida a Casa Naturista China">
+    <div class="bienvenida-contenido">
+      <img src="img/logo.webp" width="250" height="254" alt="Logo de Casa Naturista China" class="bienvenida-logo">
+      <h2>Casa Naturista China</h2>
+      <p>Tu bienestar comienza aquí</p>
+    </div>
+  </div>
+
+  <header>
+
+    <div class="barra-superior">
+      Envíos a todo el Perú &nbsp;|&nbsp; Productos 100 % originales &nbsp;|&nbsp; 2 locales en Tacna
+    </div>
+
+    <div class="encabezado">
+      <div class="contenedor">
+
+        <a href="index.html" class="logo">
+          <img src="img/logo.webp" width="250" height="254" alt="Logo de Casa Naturista China">
+          <span>Casa Naturista<br>China</span>
+        </a>
+
+        <button type="button" class="boton-hamburguesa" id="boton-menu" aria-label="Abrir o cerrar el menú" aria-expanded="false" aria-controls="menu-principal">&#9776;</button>
+
+        <nav id="menu-principal">
+          <ul class="menu">
+            <li><a href="index.html" class="activo"><i class="fa-solid fa-house"></i> Inicio</a></li>
+            <li><a href="productos.html"><i class="fa-solid fa-cart-shopping"></i> Productos</a></li>
+            <li><a href="nosotros.html"><i class="fa-solid fa-user-group"></i> Nosotros</a></li>
+            <li><a href="blog.html"><i class="fa-solid fa-book-open"></i> Blog</a></li>
+            <li><a href="contacto.html"><i class="fa-solid fa-phone"></i> Contacto</a></li>
+          </ul>
+        </nav>
+        
+        <input type="checkbox" id="theme-toggle" class="theme-toggle" aria-label="Activar modo oscuro">
+        <label for="theme-toggle" class="boton-theme" title="Cambiar modo claro/oscuro">
+          <i class="fa-solid fa-moon icono-luna" aria-hidden="true"></i>
+          <i class="fa-solid fa-sun icono-sol" aria-hidden="true"></i>
+          <span class="sr-only">Cambiar modo claro/oscuro</span>
+        </label>
+
+        <a href="https://wa.me/51919589549" class="boton-whatsapp" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp 919 589 549
+        </a>
+
+      </div>
+    </div>
+
+  </header>
+
+  <main>
+
+    <section class="portada">
+      <div class="contenedor">
+
+        <div class="portada-texto animacion-entrada">
+          <p class="frase-manuscrita">Tu bienestar comienza aquí</p>
+          <h1>EL CAMINO NATURAL A TU BIENESTAR</h1>
+          <p>
+            No vendemos frascos: te acompañamos. Cuéntanos qué quieres mejorar
+            y armamos contigo un tratamiento natural, paso a paso.
+          </p>
+          <div class="portada-botones">
+            <a href="contacto.html" class="boton boton-naranja">Recibir asesoría gratis</a>
+            <a href="productos.html" class="boton boton-borde">Ver productos</a>
+          </div>
+        </div>
+
+        <div class="portada-imagen animacion-entrada">
+          
+          <img fetchpriority="high" src="img/hero-productos.webp" width="900" height="1036" alt="Productos naturales de Casa Naturista China sobre el mostrador de la tienda">
+        </div>
+
+      </div>
+    </section>
+
+    <section class="franja-beneficios">
+      <div class="beneficio">
+        <div class="beneficio-icono">
+          <img src="img/iconos/original.svg" width="24" height="24" alt="Productos originales">
+        </div>
+        <div class="beneficio-texto">
+          <h3>Productos originales</h3>
+          <p>Trabajamos con las mejores marcas.</p>
+        </div>
+      </div>
+
+      <div class="beneficio">
+        <div class="beneficio-icono">
+          <img src="img/iconos/envios.svg" width="24" height="24" alt="Envíos a todo el Perú">
+        </div>
+        <div class="beneficio-texto">
+          <h3>Envíos a todo el Perú</h3>
+          <p>Llega seguro y rápido hasta tu puerta.</p>
+        </div>
+      </div>
+
+      <div class="beneficio">
+        <div class="beneficio-icono">
+          <img src="img/iconos/asesoria.svg" width="24" height="24" alt="Atención personalizada">
+        </div>
+        <div class="beneficio-texto">
+          <h3>Atención personalizada</h3>
+          <p>Te asesoramos para elegir lo mejor para ti.</p>
+        </div>
+      </div>
+
+      <div class="beneficio">
+        <div class="beneficio-icono">
+          <img src="img/iconos/seguridad.svg" width="24" height="24" alt="Compra segura">
+        </div>
+        <div class="beneficio-texto">
+          <h3>Compra segura</h3>
+          <p>Tus datos y pagos están protegidos.</p>
+        </div>
+      </div>
+
+      <div class="beneficio">
+        <div class="beneficio-icono">
+          <img src="img/iconos/clientes.svg" width="24" height="24" alt="Clientes satisfechos">
+        </div>
+        <div class="beneficio-texto">
+          <h3>Clientes satisfechos</h3>
+          <p>Confían en nosotros y recomiendan.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="destacados">
+      <div class="contenedor">
+        <span class="etiqueta-seccion">Los más pedidos</span>
+        <h2>Productos destacados</h2>
+        <p class="intro-seccion">
+          Conoce nuestros productos estrella para iniciar un estilo de vida más natural. Consulta disponibilidad y atención personalizada por WhatsApp.
+        </p>
+
+        <div class="grid-productos" id="grid-recomendados"></div>
+
+        <p class="enlace-mas">
+          <a href="productos.html">Ver el catálogo completo de todos los productos</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="seccion fondo-blanco" id="como-funciona">
+      <div class="contenedor">
+        <span class="etiqueta-seccion">Cómo funciona</span>
+        <h2>Lo natural funciona cuando es constante</h2>
+        <p class="intro-seccion">
+          Un producto natural no actúa como una pastilla que apaga el síntoma:
+          apoya al cuerpo para que recupere su equilibrio. Por eso importa la dosis,
+          el momento del día y el tiempo de uso, y por eso te acompañamos en cada paso.
+        </p>
+
+        <div class="cuadricula">
+          <article class="paso animacion-tarjeta">
+            <span class="numero">Paso 1</span>
+            <h3>Nos cuentas</h3>
+            <p>Qué quieres mejorar, desde cuándo y qué tomas hoy. Sin formularios eternos.</p>
+          </article>
+          <article class="paso animacion-tarjeta">
+            <span class="numero">Paso 2</span>
+            <h3>Te recomendamos</h3>
+            <p>Elegimos 1 o 2 productos, no diez, con la dosis exacta para tu caso.</p>
+          </article>
+          <article class="paso animacion-tarjeta">
+            <span class="numero">Paso 3</span>
+            <h3>Lo tomas con guía</h3>
+            <p>Horario, tiempo de uso y qué combinar. Te recordamos sobre su consumo.</p>
+          </article>
+          <article class="paso animacion-tarjeta">
+            <span class="numero">Paso 4</span>
+            <h3>Notas el cambio</h3>
+            <p>Revisamos contigo a las 3 semanas y ajustamos si hace falta.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="galeria">
+      <div class="contenedor">
+        <span class="etiqueta-seccion">Catálogo y Variedad</span>
+        <h2>Conoce nuestros productos</h2>
+        <p class="intro-seccion">
+          Explora nuestras líneas especializadas para cuidar tu salud de forma integral y natural.
+        </p>
+
+        <div class="grid-galeria">
+
+          <a href="productos.html#digestion" class="tarjeta-galeria animacion-tarjeta">
+            <img loading="lazy" decoding="async" src="img/categorias/cat-digestion.webp" width="800" height="597" alt="Categoría Digestión y Limpieza">
+            <div class="galeria-info">
+              <h3>Digestión</h3>
+            </div>
+          </a>
+
+          <a href="productos.html#energia" class="tarjeta-galeria animacion-tarjeta">
+            <img loading="lazy" decoding="async" src="img/categorias/cat-energia.webp" width="800" height="597" alt="Categoría Energía y Vitalidad">
+            <div class="galeria-info">
+              <h3>Energía y Vitalidad</h3>
+            </div>
+          </a>
+
+          <a href="productos.html#huesos" class="tarjeta-galeria animacion-tarjeta">
+            <img loading="lazy" decoding="async" src="img/categorias/cat-articulaciones.webp" width="800" height="597" alt="Categoría Huesos y Articulaciones">
+            <div class="galeria-info">
+              <h3>Huesos y Articulaciones</h3>
+            </div>
+          </a>
+
+          <a href="productos.html#defensas" class="tarjeta-galeria animacion-tarjeta">
+            <img loading="lazy" decoding="async" src="img/categorias/cat-defensas.webp" width="800" height="597" alt="Categoría Defensas e Inmunidad">
+            <div class="galeria-info">
+              <h3>Defensas</h3>
+            </div>
+          </a>
+
+          <a href="productos.html#corazon" class="tarjeta-galeria animacion-tarjeta">
+            <img loading="lazy" decoding="async" src="img/categorias/cat-corazon.webp" width="800" height="597" alt="Categoría Corazón y Presión">
+            <div class="galeria-info">
+              <h3>Corazón y Presión</h3>
+            </div>
+          </a>
+
+          <a href="productos.html#descanso" class="tarjeta-galeria animacion-tarjeta">
+            <img loading="lazy" decoding="async" src="img/categorias/cat-descanso.webp" width="800" height="597" alt="Categoría Descanso y Relajación">
+            <div class="galeria-info">
+              <h3>Descanso y Estrés</h3>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion fondo-blanco" id="necesidades">
+      <div class="contenedor">
+        <span class="etiqueta-seccion">Empecemos por ti</span>
+        <h2>¿Qué quieres mejorar hoy?</h2>
+        <p class="intro-seccion">
+          Elige una necesidad y te mostramos qué tomar, cuánto y por cuánto tiempo.
+          Sin costo y sin compromiso de compra.
+        </p>
+
+        <label class="selector-necesidad-label" for="selector-necesidad">Selecciona una necesidad:</label>
+        <select id="selector-necesidad" class="selector-necesidad" onchange="mostrarNecesidad()">
+          <option value="" selected disabled>Elige una opción</option>
+          <option value="Digestión">Digestión</option>
+          <option value="Energía">Energía</option>
+          <option value="Huesos y articulaciones">Huesos y articulaciones</option>
+          <option value="Defensas">Defensas</option>
+          <option value="Corazón">Corazón</option>
+          <option value="Belleza y piel">Belleza y piel</option>
+          <option value="Descanso y estrés">Descanso y estrés</option>
+        </select>
+        <p id="mensaje-necesidad" class="mensaje-necesidad" aria-live="polite">
+          Selecciona una necesidad para ver una recomendación.
+        </p>
+        <a id="enlace-categoria" class="boton boton-verde enlace-categoria" href="#" hidden>
+          Ver productos de esta categoría
+        </a>
+
+        <div class="cuadricula">
+          <a href="productos.html#digestion" class="necesidad">
+            <span class="icono">
+              <img loading="lazy" decoding="async" src="img/digestion.webp" width="400" height="500" alt="">
+            </span>
+            Digestión y desintoxicación
+          </a>
+
+          <a href="productos.html#energia" class="necesidad">
+            <span class="icono">
+              <img loading="lazy" decoding="async" src="img/energia.webp" width="400" height="500" alt="">
+            </span>
+            Energía y vitalidad
+          </a>
+
+          <a href="productos.html#huesos" class="necesidad">
+            <span class="icono">
+              <img loading="lazy" decoding="async" src="img/huesos.webp" width="400" height="500" alt="">
+            </span>
+            Huesos y articulaciones
+          </a>
+
+          <a href="productos.html#defensas" class="necesidad">
+            <span class="icono">
+              <img loading="lazy" decoding="async" src="img/defensas.webp" width="400" height="500" alt="">
+            </span>
+            Defensas
+          </a>
+
+          <a href="productos.html#corazon" class="necesidad">
+            <span class="icono">
+              <img loading="lazy" decoding="async" src="img/corazon.webp" width="400" height="500" alt="">
+            </span>
+            Corazón y presión
+          </a>
+
+          <a href="productos.html#piel" class="necesidad">
+            <span class="icono">
+              <img loading="lazy" decoding="async" src="img/piel.webp" width="400" height="500" alt="">
+            </span>
+            Belleza y piel
+          </a>
+
+          <a href="productos.html#descanso" class="necesidad">
+            <span class="icono">
+              <img loading="lazy" decoding="async" src="img/descanso.webp" width="400" height="500" alt="">
+            </span>
+            Descanso y estrés
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="testimonios">
+      <div class="contenedor">
+        <span class="etiqueta-seccion">Historias reales</span>
+        <h2>Personas que ya hicieron el cambio</h2>
+
+        <div class="cifras">
+          <div class="cifra"><strong>4.9/5</strong> valoración de clientes</div>
+          <div class="cifra"><strong>+800</strong> pedidos entregados</div>
+          <div class="cifra"><strong>2</strong> locales en Tacna</div>
+        </div>
+
+        <div class="cuadricula">
+          <blockquote class="testimonio">
+            <span class="estrellas">★★★★★</span>
+            <p>Me explicaron cómo tomar la cúrcuma y a las tres semanas ya dormía mejor y sin dolor de rodillas.</p>
+            <cite>Rosa M. · Tacna</cite>
+          </blockquote>
+          <blockquote class="testimonio">
+            <span class="estrellas">★★★★★</span>
+            <p>Lo mejor fue la asesoría: no me vendieron de todo, solo lo que necesitaba. Ya es mi tercera compra.</p>
+            <cite>Luis Ángel P. · Tacna</cite>
+          </blockquote>
+          <blockquote class="testimonio">
+            <span class="estrellas">★★★★★</span>
+            <p>Comparé precios en la web y fui directo al local que tenía stock. Me ahorré una vuelta.</p>
+            <cite>Paola H. · Tacna</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion fondo-blanco" id="consejos">
+      <div class="contenedor">
+        <span class="etiqueta-seccion">Blog</span>
+        <h2>Últimos consejos naturales</h2>
+        <p class="intro-seccion">
+          Guías cortas para aprovechar mejor cada producto: cómo tomarlo, a qué hora y qué errores evitar.
+        </p>
+
+        <div class="blog-grid">
+
+          <article class="blog-tarjeta animacion-tarjeta">
+            <a href="blog.html#articulo-curcuma" class="blog-imagen">
+              <img loading="lazy" decoding="async" width="640" height="1002" src="img/productos/curcuma.webp" alt="Bolsa de cúrcuma con jengibre y pimienta negra">
+              <span class="blog-categoria">Digestión</span>
+            </a>
+            <div class="blog-cuerpo">
+              <h3>Las mejores formas de consumir cúrcuma</h3>
+              <p>Sola se absorbe poco. Con estos trucos sencillos le sacas mucho más provecho.</p>
+              <a href="blog.html#articulo-curcuma" class="blog-leer">Leer artículo <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="blog-tarjeta animacion-tarjeta">
+            <a href="blog.html#articulo-maca" class="blog-imagen">
+              <img loading="lazy" decoding="async" width="640" height="853" src="img/productos/maca-negra.webp" alt="Frasco de cápsulas de maca negra">
+              <span class="blog-categoria">Energía</span>
+            </a>
+            <div class="blog-cuerpo">
+              <h3>Maca negra: cuándo y cómo tomarla</h3>
+              <p>La hora en que la tomas hace la diferencia entre tener energía o desvelarte.</p>
+              <a href="blog.html#articulo-maca" class="blog-leer">Leer artículo <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="blog-tarjeta animacion-tarjeta">
+            <a href="blog.html#articulo-magnesio" class="blog-imagen">
+              <img loading="lazy" decoding="async" width="640" height="853" src="img/productos/magnesio-complex.webp" alt="Frasco de cápsulas Magnesio Complex">
+              <span class="blog-categoria">Descanso</span>
+            </a>
+            <div class="blog-cuerpo">
+              <h3>Magnesio para dormir mejor</h3>
+              <p>Si te cuesta desconectar por la noche, el magnesio puede ser un buen aliado.</p>
+              <a href="blog.html#articulo-magnesio" class="blog-leer">Leer artículo <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="enlace-mas">
+          <a href="blog.html">Ver todos los consejos del blog</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="seccion fondo-verde">
+      <div class="contenedor texto-centrado">
+        <h2>¿No sabes por dónde empezar?</h2>
+        <p>Cuéntanos tu caso y te respondemos en menos de 24 horas con una recomendación concreta.</p>
+        <a href="contacto.html" class="boton boton-naranja">Enviar mi consulta</a>
+      </div>
+    </section>
+<section class="faq-section">
+    <div class="faq-heading">
+        <span class="faq-subtitle">Resolvemos tus dudas</span>
+        <h2>Preguntas frecuentes</h2>
+        <p>Encuentra respuestas rápidas sobre compras, envíos, atención y productos de Casa Naturista China.</p>
+    </div>
+
+    <div class="faq-container">
+        
+        <details class="faq-item" open>
+            <summary class="faq-question">
+                <span class="faq-icon"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></span>
+                ¿Realizan envíos a todo el Perú?
+            </summary>
+            <div class="faq-answer">
+                <p>Sí, realizamos envíos seguros a distintas ciudades del Perú. También puedes consultarnos por WhatsApp para coordinar tu pedido.</p>
+            </div>
+        </details>
+
+        <details class="faq-item">
+            <summary class="faq-question">
+                <span class="faq-icon"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></span>
+                ¿Cómo puedo elegir un producto?
+            </summary>
+            <div class="faq-answer">
+                <p>Puedes recibir asesoría personalizada según tu necesidad.</p>
+            </div>
+        </details>
+
+        <details class="faq-item">
+            <summary class="faq-question">
+                <span class="faq-icon"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></span>
+                ¿Dónde están ubicados?
+            </summary>
+            <div class="faq-answer">
+                <p>Tenemos dos locales en Tacna:</p>
+                <p><strong>Local 1 — Cercado:</strong> Av. Patricio Melendez 1290, Cercado de Tacna. Lunes a sábado de 9:00 a 20:00 y domingo de 9:00 a 14:00.</p>
+                <p><strong>Local 2 — Gregorio Albarracín:</strong> Asoc. San Francisco Mz 19 Lote 1, distrito CGAL, Tacna. Lunes a sábado de 9:00 a 19:00 (domingo cerrado).</p>
+                <p><a href="nosotros.html#locales">Ver fotos y mapa de nuestros locales</a></p>
+            </div>
+        </details>
+
+        <details class="faq-item">
+            <summary class="faq-question">
+                <span class="faq-icon"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></span>
+                ¿Cómo puedo comprar por WhatsApp?
+            </summary>
+            <div class="faq-answer">
+                <p>Es muy sencillo, solo debes hacer clic en el botón de abajo "Consultar por WhatsApp" para comunicarte directamente con uno de nuestros asesores.</p>
+            </div>
+        </details>
+
+        <details class="faq-item">
+            <summary class="faq-question">
+                <span class="faq-icon"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></span>
+                ¿Brindan asesoría personalizada?
+            </summary>
+            <div class="faq-answer">
+                <p>Sí, contamos con especialistas listos para resolver todas tus dudas sobre nuestros productos naturales.</p>
+            </div>
+        </details>
+    </div>
+</section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+
+      <div class="pie-columnas">
+
+        <div class="pie-columna">
+          <a href="index.html" class="logo">
+            <img src="img/logo.webp" width="250" height="254" alt="Logo de Casa Naturista China">
+            <span>Casa Naturista<br>China</span>
+          </a>
+          <p>Productos naturales originales y asesoría real para toda la familia, desde 2024 en Tacna.</p>
+        </div>
+
+        <div class="pie-columna pie-contacto">
+          <h3>Contacto</h3>
+          <ul>
+            
+            <li class="dato"><span class="dato-icono" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span><span>Local 1: Av. Patricio Melendez 1290, Cercado de Tacna</span></li>
+            <li class="dato"><span class="dato-icono" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span><span>Local 2: Asoc. San Francisco Mz 19 Lote 1- Distrito CGAL, Tacna</span></li>
+            <li class="dato"><span class="dato-icono" aria-hidden="true"><i class="fa-brands fa-whatsapp"></i></span><span>WhatsApp: <a href="https://wa.me/51919589549">919 589 549</a></span></li>
+            <li class="dato"><span class="dato-icono" aria-hidden="true"><i class="fa-solid fa-envelope"></i></span><span>Correo: <a href="mailto:farmaciachinatacna@gmail.com">farmaciachinatacna@gmail.com</a></span></li>
+          </ul>
+        </div>
+
+        <div class="pie-columna">
+          <h3>Enlaces rápidos</h3>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          
+             <li><a href="#destacados">Preguntas frecuentes</a></li>
+            <li><a href="index.html#destacados">Productos destacados</a></li>
+            <li><a href="index.html#como-funciona">Cómo funciona</a></li>
+            <li><a href="index.html#necesidades">¿Qué quieres mejorar?</a></li>
+          </ul>
+        </div>
+
+        <div class="pie-columna">
+          <h3>Síguenos</h3>
+          
+          <div class="redes">
+            
+            <a href="https://www.facebook.com/casanaturistachina/" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i> Facebook</a>
+            <a href="https://www.instagram.com/casanaturistachina/?hl=es-la/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Instagram</a>
+            <a href="https://www.tiktok.com/@casanaturistachina?lang=es/" target="_blank" rel="noopener"><i class="fa-brands fa-tiktok"></i> TikTok</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pie-final">
+        <p>&copy; 2026 Casa Naturista China. Todos los derechos reservados.</p>
+        <ul>
+          <li><a href="#">Términos</a></li>
+          <li><a href="#">Privacidad</a></li>
+          <li><a href="#">Libro de reclamaciones</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/datos.js" defer></script>
+  <script src="js/funciones.js" defer></script>
+</body>
+
+</html>
+

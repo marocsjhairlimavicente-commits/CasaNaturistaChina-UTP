@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <!-- 1. Datos básicos: codificación (tildes y ñ) y vista adaptable en celular -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos | Casa Naturista China</title>
+
+  <!-- 2. Para buscadores (SEO): descripción, palabras clave, autor e indexación -->
+  <meta name="description" content="Catálogo y tabla comparativa de productos naturales de Casa Naturista China: precios, forma de uso y disponibilidad por local.">
+  <meta name="keywords" content="catálogo naturista, precios productos naturales, cúrcuma, maca negra, aguaje, colágeno, magnesio, Tacna">
+  <meta name="author" content="Grupo 2 - Taller de Programación Web (UTP)">
+  <meta name="robots" content="index, follow">
+
+  <!-- 3. Color de la barra del navegador en el celular (claro y oscuro) -->
+  <meta name="theme-color" content="#1E5A2C" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+
+  <!-- 4. Vista previa al compartir el enlace (WhatsApp, Facebook, X).
+       Cuando el sitio esté publicado, og:image debe llevar la dirección completa (https://...). -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Casa Naturista China">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Productos | Casa Naturista China">
+  <meta property="og:description" content="Catálogo y tabla comparativa de productos naturales de Casa Naturista China: precios, forma de uso y disponibilidad por local.">
+  <meta property="og:image" content="img/hero-productos.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- 5. Iconos: pestaña del navegador y acceso directo en iPhone -->
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/logo.png">
+
+  <!-- 6. Fuente Poppins (preconnect adelanta la conexión con Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- 7. Estilos (Impresion.css solo se usa al imprimir) y modo oscuro -->
+  <link rel="stylesheet" href="css/estilos.css">
+  <!-- Iconos Font Awesome: los cargo sin bloquear la página (media="print" y al terminar
+       paso a "all"), así el texto aparece antes. Si no hay JavaScript, entra por <noscript>. -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+  <link rel="stylesheet" href="css/Impresion.css" media="print">
+
+  <script src="js/tema.js"></script>
+</head>
+
+<body>
+
+  <header>
+    <div class="barra-superior">
+      Envíos a todo el Perú &nbsp;|&nbsp; Productos 100 % originales &nbsp;|&nbsp; 2 locales en Tacna
+    </div>
+    <div class="encabezado">
+      <div class="contenedor">
+        <a href="index.html" class="logo">
+          <img src="img/logo.webp" width="250" height="254" alt="Logo de Casa Naturista China">
+          <span>Casa Naturista<br>China</span>
+        </a>
+
+        <button type="button" class="boton-hamburguesa" id="boton-menu" aria-label="Abrir o cerrar el menú" aria-expanded="false" aria-controls="menu-principal">&#9776;</button>
+        <nav id="menu-principal">
+          <ul class="menu">
+            <li><a href="index.html"><i class="fa-solid fa-house"></i> Inicio</a></li>
+            <li><a href="productos.html" class="activo"><i class="fa-solid fa-cart-shopping"></i> Productos</a></li>
+            <li><a href="nosotros.html"><i class="fa-solid fa-user-group"></i> Nosotros</a></li>
+            <li><a href="blog.html"><i class="fa-solid fa-book-open"></i> Blog</a></li>
+            <li><a href="contacto.html"><i class="fa-solid fa-phone"></i> Contacto</a></li>
+          </ul>
+        </nav>
+        
+        <input type="checkbox" id="theme-toggle" class="theme-toggle" aria-label="Activar modo oscuro">
+        <label for="theme-toggle" class="boton-theme" title="Cambiar modo claro/oscuro">
+          <i class="fa-solid fa-moon icono-luna" aria-hidden="true"></i>
+          <i class="fa-solid fa-sun icono-sol" aria-hidden="true"></i>
+          <span class="sr-only">Cambiar modo claro/oscuro</span>
+        </label>
+        <a href="https://wa.me/51919589549" class="boton-whatsapp" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp 919 589 549
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="seccion fondo-blanco" id="carrusel">
+      <div class="contenedor">
+        <span class="etiqueta-seccion">Los más pedidos</span>
+        <h1 class="titulo-pagina">Productos en vitrina</h1>
+        <p class="intro-seccion">Desliza horizontalmente con el mouse, el panel táctil o el dedo para ver nuestros productos favoritos.</p>
+        
+        <img src="img/productos originales.svg" width="240" height="180" alt="100% productos originales" class="pro">
+
+        <div class="carrusel" role="region" aria-roledescription="carrusel" aria-label="Productos más pedidos">
+
+          <button type="button" class="carrusel-boton carrusel-anterior" id="vitrina-anterior" aria-controls="vitrina-pista" aria-label="Ver productos anteriores">
+            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+          </button>
+
+          <div class="carrusel-pista" id="vitrina-pista" tabindex="0" aria-live="off"></div>
+
+          <button type="button" class="carrusel-boton carrusel-siguiente" id="vitrina-siguiente" aria-controls="vitrina-pista" aria-label="Ver más productos">
+            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="por-necesidad">
+      <div class="contenedor">
+        <span class="etiqueta-seccion">Catálogo</span>
+        <h2>Productos por necesidad</h2>
+        <p class="intro-seccion">Los productos más recomendados para tu salud, organizados según lo que deseas mejorar.</p>
+
+        <div class="buscador-catalogo">
+          <label class="selector-necesidad-label" for="buscador-productos">Buscar un producto:</label>
+          <div class="buscador-campo">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input type="search" id="buscador-productos" placeholder="Escribe maca, cúrcuma, magnesio..." autocomplete="off">
+            <button type="button" id="limpiar-busqueda" aria-label="Limpiar búsqueda" title="Limpiar búsqueda">&times;</button>
+          </div>
+          <p id="mensaje-busqueda" class="buscador-mensaje" role="status" aria-live="polite">Escribe el nombre de un producto para encontrarlo.</p>
+          <button type="button" id="btn-buscar" class="boton boton-borde boton-busqueda-rapida" onclick="busquedaRapida()"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Búsqueda rápida</button>
+        </div>
+
+        <label class="selector-necesidad-label" for="selector-necesidad">Filtrar por necesidad:</label>
+        <select id="selector-necesidad" class="selector-necesidad">
+          <option value="Todos" selected>Todos</option>
+          <option value="Digestión">Digestión</option>
+          <option value="Energía">Energía</option>
+          <option value="Huesos y articulaciones">Huesos y articulaciones</option>
+          <option value="Defensas">Defensas</option>
+          <option value="Corazón">Corazón</option>
+          <option value="Belleza y piel">Belleza y piel</option>
+          <option value="Descanso y estrés">Descanso y estrés</option>
+        </select>
+        <p id="resultado-filtro" class="mensaje-necesidad" aria-live="polite"></p>
+
+        <div id="catalogo-necesidad"></div>
+
+      </div>
+    </section>
+
+    <section class="seccion fondo-blanco" id="comparativa">
+      <div class="contenedor">
+        <h2>Tabla comparativa de productos</h2>
+        <p class="intro-seccion">Precios en soles (S/). Disponibilidad actualizada al 8 de septiembre de 2026.</p>
+
+        <div class="tabla-contenedor">
+          <table class="tabla">
+            <caption>Productos naturales — Casa Naturista China</caption>
+
+            <thead>
+              <tr>
+                <th>Producto</th>
+                <th>Beneficio principal</th>
+                <th>Cómo se toma</th>
+                <th>Presentación</th>
+                <th>Precio</th>
+                <th>Local 1</th>
+                <th>Local 2</th>
+              </tr>
+            </thead>
+
+            <tbody id="tabla-comparativa-cuerpo"></tbody>
+          </table>
+        </div>
+
+        <p>
+          <a href="https://wa.me/51919589549?text=Hola,%20quiero%20la%20lista%20de%20precios%20completa" target="_blank" rel="noopener">
+            Pedir la lista de precios completa por WhatsApp
+          </a>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie-columnas">
+        <div class="pie-columna">
+          <a href="index.html" class="logo">
+            <img src="img/logo.webp" width="250" height="254" alt="Logo de Casa Naturista China">
+            <span>Casa Naturista<br>China</span>
+          </a>
+          <p>Productos naturales originales y asesoría real para toda la familia, desde 2024 en Tacna.</p>
+        </div>
+        <div class="pie-columna pie-contacto">
+          <h3>Contacto</h3>
+          <ul>
+            
+            <li class="dato"><span class="dato-icono" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span><span>Local 1: Av. Patricio Melendez 1290, Cercado de Tacna</span></li>
+            <li class="dato"><span class="dato-icono" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span><span>Local 2: Asoc. San Francisco Mz 19 Lote 1- Distrito CGAL, Tacna</span></li>
+            <li class="dato"><span class="dato-icono" aria-hidden="true"><i class="fa-brands fa-whatsapp"></i></span><span>WhatsApp: <a href="https://wa.me/51919589549">919 589 549</a></span></li>
+            <li class="dato"><span class="dato-icono" aria-hidden="true"><i class="fa-solid fa-envelope"></i></span><span>Correo: <a href="mailto:farmaciachinatacna@gmail.com">farmaciachinatacna@gmail.com</a></span></li>
+        </div>
+        <div class="pie-columna">
+          <h3>Enlaces rápidos</h3>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="index.html#destacados">Productos destacados</a></li>
+            <li><a href="index.html#como-funciona">Cómo funciona</a></li>
+            <li><a href="index.html#necesidades">¿Qué quieres mejorar?</a></li>
+          </ul>
+        </div>
+        <div class="pie-columna">
+          <h3>Síguenos</h3>
+          <div class="redes">
+            
+            <a href="https://www.facebook.com/casanaturistachina/" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i> Facebook</a>
+            <a href="https://www.instagram.com/casanaturistachina/?hl=es-la/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Instagram</a>
+            <a href="https://www.tiktok.com/@casanaturistachina?lang=es/" target="_blank" rel="noopener"><i class="fa-brands fa-tiktok"></i> TikTok</a>
+          </div>
+        </div>
+      </div>
+      <div class="pie-final">
+        <p>&copy; 2026 Casa Naturista China. Todos los derechos reservados.</p>
+        <ul>
+          <li><a href="#">Términos</a></li>
+          <li><a href="#">Privacidad</a></li>
+          <li><a href="#">Libro de reclamaciones</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <div id="modal-producto" class="modal" hidden>
+    <div class="modal-caja" role="dialog" aria-modal="true" aria-labelledby="modal-nombre" aria-describedby="modal-descripcion" tabindex="-1">
+      <button type="button" class="modal-cerrar" id="modal-cerrar" aria-label="Cerrar ventana">&times;</button>
+      <div class="modal-imagen">
+        <img id="modal-imagen" src="" alt="">
+      </div>
+      <div class="modal-info">
+        <span class="categoria" id="modal-categoria"></span>
+        <h2 id="modal-nombre"></h2>
+        <p class="modal-precio" id="modal-precio"></p>
+        <p class="estado-stock" id="modal-stock"></p>
+        <p id="modal-descripcion"></p>
+        <p class="como-tomar" id="modal-como-tomar"></p>
+        <div class="modal-botones">
+          <button type="button" class="boton boton-borde boton-lista" id="modal-lista" data-nombre=""><i class="fa-solid fa-plus" aria-hidden="true"></i> Agregar a mi lista</button>
+          <a id="modal-whatsapp" class="boton boton-verde" href="#" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Consultar por WhatsApp</a>
+        </div>
+      </div>
+
+      <form id="form-consulta" class="modal-form" novalidate>
+        <h3>¿Tienes alguna duda? Escríbenos</h3>
+
+        <div class="modal-campo">
+          <label for="consulta-nombre">Tu nombre</label>
+          <input type="text" id="consulta-nombre" name="nombre" placeholder="Ej. Ana Quispe" autocomplete="name">
+          <p class="modal-error" id="error-nombre" aria-live="polite"></p>
+        </div>
+
+        <div class="modal-campo">
+          <label for="consulta-telefono">Número de WhatsApp</label>
+          <input type="tel" id="consulta-telefono" name="telefono" placeholder="9XXXXXXXX" inputmode="numeric" maxlength="9" autocomplete="tel">
+          <p class="modal-error" id="error-telefono" aria-live="polite"></p>
+        </div>
+
+        <div class="modal-campo">
+          <label for="consulta-producto">Producto de interés</label>
+          
+          <input type="text" id="consulta-producto" name="producto" readonly>
+        </div>
+
+        <div class="modal-campo">
+          <label for="consulta-mensaje">Consulta o mensaje</label>
+          <textarea id="consulta-mensaje" name="mensaje" rows="3" placeholder="Ej. ¿Lo puede tomar una persona con presión alta?"></textarea>
+          <p class="modal-error" id="error-mensaje" aria-live="polite"></p>
+        </div>
+
+        <button type="submit" class="boton boton-verde">Enviar consulta</button>
+        <p class="modal-confirmacion" id="consulta-confirmacion" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <button type="button" id="btn-carrito" class="carrito-flotante" aria-haspopup="dialog" aria-controls="modal-carrito" aria-label="Abrir mi lista de productos">
+    <i class="fa-solid fa-basket-shopping" aria-hidden="true"></i>
+    <span class="carrito-flotante-texto">Mi lista</span>
+    <span id="carrito-contador" class="carrito-contador" hidden>0</span>
+  </button>
+
+  <div id="modal-carrito" class="modal" hidden>
+    <div class="modal-caja carrito-caja" role="dialog" aria-modal="true" aria-labelledby="carrito-titulo" tabindex="-1">
+      <button type="button" class="modal-cerrar" id="carrito-cerrar" aria-label="Cerrar mi lista">&times;</button>
+      <h2 id="carrito-titulo">Mi lista de productos</h2>
+
+      <p id="carrito-vacio" class="carrito-vacio">Aún no hay productos en tu lista. Usa el botón "Agregar a mi lista" del catálogo.</p>
+      <ul id="carrito-items" class="carrito-items"></ul>
+
+      <div id="carrito-resumen" class="carrito-resumen" hidden>
+        <p class="carrito-total-fila">Total estimado: <strong id="carrito-total">S/ 0.00</strong></p>
+        <div class="carrito-acciones">
+          <a id="carrito-whatsapp" class="boton boton-verde carrito-whatsapp" href="#" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Consultar disponibilidad por WhatsApp</a>
+          <button type="button" id="carrito-vaciar" class="boton boton-borde carrito-vaciar">Vaciar carrito</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/datos.js" defer></script>
+  <script src="js/funciones.js" defer></script>
+</body>
+
+</html>
+

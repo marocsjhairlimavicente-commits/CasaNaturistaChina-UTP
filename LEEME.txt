@@ -1,0 +1,34 @@
+# Casa Naturista China — versión simplificada
+
+## Estructura
+- 6 páginas HTML: inicio, productos, nosotros, blog, contacto y error 404.
+- `css/estilos.css`: estilos generales y específicos integrados.
+- `css/Impresion.css`: estilos para impresión.
+- `js/datos.js`: categorías y arreglo de productos.
+- `js/funciones.js`: generación del catálogo, filtros, carrito, lista, modales, formulario y menú.
+- `js/tema.js`: modo claro/oscuro persistente.
+
+## Cambios de esta revisión
+- Los estilos que estaban dentro de `<style>` en `index.html` se trasladaron a `css/estilos.css`; no se creó otro CSS.
+- La ampliación de fotografías tiene un solo visor. Se usa tanto en las imágenes del catálogo como en la imagen del modal.
+- Las tarjetas creadas por JavaScript y la imagen del modal ahora también se pueden ampliar con teclado.
+- Se retiraron comentarios HTML extensos y reglas de hover duplicadas, manteniendo comentarios breves donde aclaran una función.
+
+## Recursos gráficos
+Las carpetas `img/` y `media/` no estaban incluidas entre los archivos recibidos. Copia las carpetas originales de tu proyecto dentro de esta carpeta, respetando nombres y rutas. Por ejemplo: `img/logo.png`, `img/productos/` y `media/presentacion.mp4`. No cambies los nombres porque los HTML los referencian.
+
+## Cómo probar
+1. Descomprime el ZIP.
+2. Copia dentro las carpetas originales `img/` y `media/`.
+3. Abre la carpeta en Visual Studio Code.
+4. Ejecuta `index.html` con Live Server (o abre el HTML en el navegador).
+5. Prueba el catálogo, los filtros, el modal de detalles, la lista/carrito y las consultas por WhatsApp.
+
+## Alcance académico y comercial
+No se utiliza base de datos ni framework. Los productos se almacenan en un arreglo JavaScript. El carrito usa `localStorage` en el navegador. Los datos de stock son demostrativos y no se sincronizan entre locales ni representan inventario en tiempo real. Las consultas se preparan para WhatsApp; no se registra una venta automáticamente.
+
+## Contenidos del sílabo conservados
+HTML semántico, enlaces, imágenes, formularios, tablas y video; CSS externo, selectores, Flexbox, Grid, responsive, transiciones y animaciones; JavaScript con variables, constantes, arreglos, objetos, funciones, condicionales, ciclos, operadores, eventos, DOM, `alert`, `confirm`, `prompt` y `localStorage`.
+
+
+Actualización: el catálogo incluye búsqueda en tiempo real combinable con el filtro por necesidad. Se retiró la lista duplicada que aparecía dentro de la página Productos. El carrito y su modal independiente se mantienen.
